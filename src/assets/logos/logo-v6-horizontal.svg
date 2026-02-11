@@ -1,0 +1,41 @@
+<!-- Unika Health Logo - Version 6 扁平化，无发光 -->
+<svg width="240" height="50" viewBox="0 0 240 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="flat-v6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1775f5"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 图形 U - 顶部微圆、转角锐角，折中质感 -->
+  <g id="graphic-u">
+    <path
+      d="M 6 8 L 6 28 Q 6 32, 10 32 Q 16 32, 22 32 Q 26 32, 26 28 L 26 8"
+      stroke="url(#flat-v6)"
+      stroke-width="6"
+      fill="none"
+      stroke-linecap="round"
+      stroke-linejoin="miter"
+    />
+    <path
+      d="M 10 20 Q 12 18, 14 20 T 18 20 T 22 20"
+      stroke="url(#flat-v6)"
+      stroke-width="2"
+      fill="none"
+      opacity="0.8"
+      stroke-linecap="round"
+    />
+    <circle cx="16" cy="30" r="3" fill="url(#flat-v6)"/>
+  </g>
+
+  <!-- NIKA.HEALTH - Unika 为一个单词，I 与 K 拉近 -->
+  <g id="text-nika-health">
+    <text x="31" y="25" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700" fill="#0f172a" letter-spacing="-0.5" dominant-baseline="middle">N</text>
+    <text x="44" y="25" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700" fill="#0f172a" letter-spacing="-0.5" dominant-baseline="middle">I</text>
+    <circle cx="46" cy="17" r="2" fill="url(#flat-v6)"/>
+    <text x="49" y="25" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700" fill="#0f172a" letter-spacing="-0.5" dominant-baseline="middle">KA</text>
+    <!-- 点放在 A 和 H 之间，偏右；a 与 h 空隙不变 -->
+    <circle cx="78" cy="25" r="2.5" fill="url(#flat-v6)"/>
+    <text x="85" y="25" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="500" fill="#475569" letter-spacing="0.2" dominant-baseline="middle">HEALTH</text>
+  </g>
+</svg>

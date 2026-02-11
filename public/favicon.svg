@@ -1,0 +1,28 @@
+<!-- Unika Health Favicon - V6 扁平化，无发光 -->
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="favicon-flat-v6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1775f5"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(6, 6)">
+    <path
+      d="M 8 4 L 8 28 Q 8 32, 12 32 Q 26 32, 40 32 Q 44 32, 44 28 L 44 4"
+      stroke="url(#favicon-flat-v6)"
+      stroke-width="8"
+      fill="none"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M 12 18 Q 16 16, 20 18 T 28 18 T 36 18 T 44 18"
+      stroke="url(#favicon-flat-v6)"
+      stroke-width="3.5"
+      fill="none"
+      opacity="0.8"
+      stroke-linecap="round"
+    />
+    <circle cx="26" cy="30" r="4" fill="url(#favicon-flat-v6)"/>
+  </g>
+</svg>

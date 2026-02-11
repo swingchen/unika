@@ -1,0 +1,28 @@
+<!-- Unika Health Icon - Version 6 扁平化，无发光 -->
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="flat-icon-v6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1775f5"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(8, 8)">
+    <path
+      d="M 6 4 L 6 22 Q 6 26, 10 26 Q 16 26, 22 26 Q 26 26, 26 22 L 26 4"
+      stroke="url(#flat-icon-v6)"
+      stroke-width="7"
+      fill="none"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M 10 16 Q 12 14, 14 16 T 18 16 T 22 16"
+      stroke="url(#flat-icon-v6)"
+      stroke-width="2.5"
+      fill="none"
+      opacity="0.8"
+      stroke-linecap="round"
+    />
+    <circle cx="16" cy="24" r="3.5" fill="url(#flat-icon-v6)"/>
+  </g>
+</svg>

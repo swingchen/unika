@@ -1,0 +1,160 @@
+<!-- Unika Health Logo - Version 5.4 (Horizontal) -->
+<!-- 设计理念：简洁大方的字母 U，融入 Remote Patient Monitoring 概念 -->
+<!-- 2026年设计趋势优化：极简主义、柔和渐变、现代发光效果、提升可读性 -->
+<svg width="240" height="50" viewBox="0 0 240 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- 主渐变 - 2026趋势：更柔和、更自然的色彩过渡 -->
+    <linearGradient id="gradient-v5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1775f5"/>
+      <stop offset="40%" stop-color="#2e95ff"/>
+      <stop offset="70%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    
+    <!-- 现代发光效果 - 2026趋势：更精细、更柔和的发光 -->
+    <filter id="glow-v5" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- 强发光效果 - 用于主要元素，更精细的控制 -->
+    <filter id="strong-glow-v5" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- 简化光泽效果 - 2026趋势：减少图层，保持质感 -->
+    <linearGradient id="shine-v5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="white" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0.15"/>
+    </linearGradient>
+    
+    <!-- 简化高光效果 -->
+    <linearGradient id="highlight-v5" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="white" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- 图形化的 U 字母 - 2026趋势：简化设计，保持现代感 -->
+  <g id="graphic-u">
+    <!-- U 的左竖边 - 简化到2层：主路径+光泽层 -->
+    <path 
+      d="M 6 8 
+         L 6 28 
+         Q 6 32, 10 32" 
+      stroke="url(#gradient-v5)" 
+      stroke-width="6.5" 
+      fill="none" 
+      stroke-linecap="round" 
+      stroke-linejoin="round"
+      filter="url(#strong-glow-v5)"
+    />
+    <!-- 左竖边光泽层 - 简化版 -->
+    <path 
+      d="M 6 8 
+         L 6 28 
+         Q 6 32, 10 32" 
+      stroke="url(#shine-v5)" 
+      stroke-width="5" 
+      fill="none" 
+      stroke-linecap="round" 
+      stroke-linejoin="round"
+      opacity="0.7"
+    />
+    
+    <!-- U 的底部（弧形） -->
+    <path 
+      d="M 10 32 
+         Q 16 32, 22 32" 
+      stroke="url(#gradient-v5)" 
+      stroke-width="6.5" 
+      fill="none" 
+      stroke-linecap="round"
+      filter="url(#strong-glow-v5)"
+    />
+    <!-- 底部光泽层 -->
+    <path 
+      d="M 10 32 
+         Q 16 32, 22 32" 
+      stroke="url(#shine-v5)" 
+      stroke-width="5" 
+      fill="none" 
+      stroke-linecap="round"
+      opacity="0.6"
+    />
+    
+    <!-- U 的右竖边 -->
+    <path 
+      d="M 22 32 
+         Q 26 32, 26 28 
+         L 26 8" 
+      stroke="url(#gradient-v5)" 
+      stroke-width="6.5" 
+      fill="none" 
+      stroke-linecap="round" 
+      stroke-linejoin="round"
+      filter="url(#strong-glow-v5)"
+    />
+    <!-- 右竖边光泽层 -->
+    <path 
+      d="M 22 32 
+         Q 26 32, 26 28 
+         L 26 8" 
+      stroke="url(#shine-v5)" 
+      stroke-width="5" 
+      fill="none" 
+      stroke-linecap="round" 
+      stroke-linejoin="round"
+      opacity="0.7"
+    />
+    
+    <!-- U 内部的波形 - 2026趋势：更流畅的曲线 -->
+    <path 
+      d="M 10 20 
+         Q 12 18, 14 20 
+         T 18 20 
+         T 22 20" 
+      stroke="url(#gradient-v5)" 
+      stroke-width="2.5" 
+      fill="none" 
+      opacity="0.75" 
+      stroke-linecap="round"
+      filter="url(#glow-v5)"
+    />
+    
+    <!-- U 底部的连接点 - 简化设计 -->
+    <circle cx="16" cy="30" r="3.5" fill="url(#gradient-v5)" opacity="0.95" filter="url(#strong-glow-v5)"/>
+    <!-- 连接点高光 - 简化到1层 -->
+    <circle cx="16" cy="29" r="2.5" fill="white" opacity="0.7"/>
+  </g>
+  
+  <!-- Text: NIKA.HEALTH - 2026趋势：优化字间距和排版 -->
+  <g id="text-nika-health">
+    <!-- NIKA - 优化字间距 -->
+    <text x="38" y="25" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a" letter-spacing="-0.4" dominant-baseline="middle">N</text>
+    <text x="52" y="25" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a" letter-spacing="-0.4" dominant-baseline="middle">I</text>
+    <!-- I字母的点 - 监测数据点 -->
+    <circle cx="54" cy="17" r="2.5" fill="url(#gradient-v5)" filter="url(#glow-v5)"/>
+    <circle cx="54" cy="17" r="1.5" fill="white" opacity="0.95"/>
+    <text x="61" y="25" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a" letter-spacing="-0.4" dominant-baseline="middle">KA</text>
+    
+    <!-- 点号 - 优化间距 -->
+    <circle cx="86" cy="25" r="1.5" fill="#64748b" opacity="0.6"/>
+    
+    <!-- HEALTH - 优化字间距和颜色对比 -->
+    <text x="94" y="25" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#475569" letter-spacing="0.25" dominant-baseline="middle">
+      <tspan>HEALTH</tspan>
+    </text>
+    <!-- H字母中的健康监测波形 - 更流畅 -->
+    <path d="M 96 12 L 97.5 14.5 L 99 12 L 100.5 14.5 L 102 12" stroke="#1775f5" stroke-width="2" fill="none" opacity="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

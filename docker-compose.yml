@@ -1,0 +1,26 @@
+# Docker Compose 配置
+# 用于本地开发和测试
+
+version: '3.8'
+
+services:
+  # Unika Health 前端应用
+  unika-health:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: unika-health
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/health"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    labels:
+      - "com.unika.health.description=Unika Health Frontend Application"
+      - "com.unika.health.version=1.0.0"

@@ -1,0 +1,39 @@
+<!-- Unika Health Logo - Version 3 (Horizontal) -->
+<!-- ¾¡õ: Ãb + pnA,a	)¦„e·ÑK -->
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient-v3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#1775f5"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Icon: Heart + Data Flow -->
+  <g id="icon">
+    <!-- Ãb -->
+    <path d="M27 40 C27 40 12 30 12 22 C12 17 15 14 19 14 C22 14 24.5 16 27 19 C29.5 16 32 14 35 14 C39 14 42 17 42 22 C42 30 27 40 27 40 Z" 
+          fill="#ef4444" 
+          opacity="0.1"/>
+    <path d="M27 40 C27 40 12 30 12 22 C12 17 15 14 19 14 C22 14 24.5 16 27 19 C29.5 16 32 14 35 14 C39 14 42 17 42 22 C42 30 27 40 27 40 Z" 
+          stroke="#ef4444" 
+          stroke-width="2.5" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" 
+          fill="none"/>
+    
+    <!-- pnA (ÇÃb„	²¿) -->
+    <path d="M10 27 L16 27 L19 23 L21 31 L23 27 L25 27 L27 23 L29 27 L31 27 L33 31 L35 23 L38 27 L44 27" 
+          stroke="#1775f5" 
+          stroke-width="2" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" 
+          fill="none"/>
+    
+    <!-- pn¹ -->
+    <circle cx="27" cy="23" r="2" fill="#1775f5"/>
+  </g>
+  
+  <!-- ‡W -->
+  <text x="58" y="28" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="#0f172a" letter-spacing="-0.5">UNIKA</text>
+  <text x="58" y="44" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#64748b" letter-spacing="0.5">HEALTH</text>
+</svg>

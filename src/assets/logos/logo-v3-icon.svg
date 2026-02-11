@@ -1,0 +1,29 @@
+<!-- Unika Health Logo - Version 3 (Icon Only) -->
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient-v3-icon" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#1775f5"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Ìo -->
+  <rect width="64" height="64" rx="12" fill="url(#gradient-v3-icon)"/>
+  
+  <!-- Heart + Data Flow (}rH,) -->
+  <g transform="translate(11, 12)">
+    <path d="M21 32 C21 32 8 24 8 17.5 C8 13.5 10.5 11 13.5 11 C16 11 18 12.5 21 15 C24 12.5 26 11 28.5 11 C31.5 11 34 13.5 34 17.5 C34 24 21 32 21 32 Z" 
+          stroke="white" 
+          stroke-width="2.5" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" 
+          fill="none"/>
+    <path d="M6 21 L11 21 L13.5 18 L15.5 24 L17.5 21 L19 21 L21 18 L23 21 L24.5 21 L26.5 24 L28.5 18 L31 21 L36 21" 
+          stroke="white" 
+          stroke-width="2" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" 
+          fill="none"/>
+    <circle cx="21" cy="18" r="1.8" fill="white"/>
+  </g>
+</svg>

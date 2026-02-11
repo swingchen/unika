@@ -1,0 +1,38 @@
+<!-- Unika Health Logo - Version 2 (Horizontal) -->
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient-v2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1775f5"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Icon: Shield + Network -->
+  <g id="icon">
+    <!-- Shield background -->
+    <path d="M27 12 C18 12 15 15 15 15 L15 26 C15 32 18 38 27 44 C36 38 39 32 39 26 L39 15 C39 15 36 12 27 12 Z" 
+          fill="url(#gradient-v2)" 
+          opacity="0.1"/>
+    <path d="M27 12 C18 12 15 15 15 15 L15 26 C15 32 18 38 27 44 C36 38 39 32 39 26 L39 15 C39 15 36 12 27 12 Z" 
+          stroke="url(#gradient-v2)" 
+          stroke-width="2.5" 
+          fill="none"/>
+    
+    <!-- Network nodes -->
+    <circle cx="27" cy="24" r="2.5" fill="#1775f5"/>
+    <circle cx="20" cy="28" r="1.8" fill="#22c55e"/>
+    <circle cx="34" cy="28" r="1.8" fill="#22c55e"/>
+    <circle cx="23" cy="33" r="1.5" fill="#64748b"/>
+    <circle cx="31" cy="33" r="1.5" fill="#64748b"/>
+    
+    <!-- Network connections -->
+    <line x1="27" y1="24" x2="20" y2="28" stroke="#1775f5" stroke-width="1.5" opacity="0.6"/>
+    <line x1="27" y1="24" x2="34" y2="28" stroke="#1775f5" stroke-width="1.5" opacity="0.6"/>
+    <line x1="20" y1="28" x2="23" y2="33" stroke="#22c55e" stroke-width="1.2" opacity="0.5"/>
+    <line x1="34" y1="28" x2="31" y2="33" stroke="#22c55e" stroke-width="1.2" opacity="0.5"/>
+  </g>
+  
+  <!-- Text: UNIKA HEALTH -->
+  <text x="58" y="28" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif" font-size="20" font-weight="700" fill="#0f172a" letter-spacing="-0.5">UNIKA</text>
+  <text x="58" y="44" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif" font-size="14" font-weight="500" fill="#64748b" letter-spacing="0.5">HEALTH</text>
+</svg>

@@ -1,0 +1,30 @@
+<!-- Unika Health Logo - Version 1 (Horizontal) -->
+<!-- ¾¡õ: Ã5âbe U WÍ,aíe·ÑK -->
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon: ECG Wave + U -->
+  <g id="icon">
+    <!-- U WÍú@b¶ -->
+    <path d="M15 12C15 12 15 28 15 32C15 38.6274 20.3726 44 27 44C33.6274 44 39 38.6274 39 32C39 28 39 12 39 12" 
+          stroke="#1775f5" 
+          stroke-width="3.5" 
+          stroke-linecap="round" 
+          fill="none"/>
+    
+    <!-- Ã5âbà  -->
+    <path d="M12 22 L18 22 L21 16 L24 28 L27 22 L42 22" 
+          stroke="#22c55e" 
+          stroke-width="2.5" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" 
+          fill="none"/>
+    
+    <!-- pn¹ -->
+    <circle cx="27" cy="22" r="2.5" fill="#22c55e"/>
+  </g>
+  
+  <!-- ‡W: UNIKA -->
+  <text x="58" y="28" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="#0f172a" letter-spacing="-0.5">UNIKA</text>
+  
+  <!-- ‡W: Health -->
+  <text x="58" y="44" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#64748b" letter-spacing="0.5">HEALTH</text>
+</svg>
